@@ -11,19 +11,19 @@ import pygame
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 pygame.init()                                      # Start PyGame so we can use it
-screen = pygame.display.set_mode((600, 700))       # Create a 600 by 700 pixel window
-pygame.display.set_caption("Pioneer Clicker")      # Text shown in the window's title bar
+screen = pygame.display.set_mode((800, 1000))       # Create a 800 by 1000 pixel window
+pygame.display.set_caption("Pioneer Burger King Foot Lettuce Clicker - Play the original at https://scratch.mit.edu/projects/894921586/")      # Text shown in the window's title bar
 font = pygame.font.Font(None, 48)                  # Default font, size 48, used for drawing text
 clock = pygame.time.Clock()                        # Controls how fast the game loop runs
 
 # Load the two images the game needs.
-click_img = pygame.image.load("cookie.png")
+click_img = pygame.image.load("lettuce.png")
 logo_img = pygame.image.load("Store.png")
 
 # A "rect" is a rectangle that holds the position and size of an image.
 # We use rects to know where to draw images and to detect mouse clicks.
 click_rect = click_img.get_rect(topleft=(150, 30))   # Pete sits near the top of the window
-logo_rect = logo_img.get_rect(topleft=(180, 540))    # Logo sits below the text
+logo_rect = logo_img.get_rect(topleft=(180, 740))    # Logo sits below the text
 
 # === GAME VARIABLES ===
 score = 0     # How many points the player has earned
@@ -62,9 +62,9 @@ while running:
 
     # font.render turns a string into a text image. Then we blit it onto the screen.
     # The True means "smooth the edges". (0, 0, 0) is black.
-    screen.blit(font.render(f"Score: {score}", True, (0, 0, 0)), (200, 360))
-    screen.blit(font.render(f"PPC: {ppc}", True, (0, 0, 0)), (200, 410))
-    screen.blit(font.render(f"Upgrade: {cost}", True, (0, 0, 0)), (200, 460))
+    screen.blit(font.render(f"Score: {score}", True, (0, 0, 0)), (200, 560))
+    screen.blit(font.render(f"PPC: {ppc}", True, (0, 0, 0)), (200, 610))
+    screen.blit(font.render(f"Upgrade: {cost}", True, (0, 0, 0)), (200, 660))
 
     # Only show the logo (the upgrade button) when the player can afford it.
     if score >= cost:
