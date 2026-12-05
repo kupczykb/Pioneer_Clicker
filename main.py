@@ -16,6 +16,11 @@ pygame.display.set_caption("Pioneer Burger King Foot Lettuce Clicker - Play the 
 font = pygame.font.Font(None, 48)                  # Default font, size 48, used for drawing text
 clock = pygame.time.Clock()                        # Controls how fast the game loop runs
 
+#load my amazing music
+pygame.mixer.music.load("music.wav")
+pygame.mixer.music.set_volume(0.5)
+pygame.mixer.music.play(-1)  # Play the music in a loop (-1 means loop forever)
+
 # Load the two images the game needs.
 click_img = pygame.image.load("lettuce.png")
 logo_img = pygame.image.load("Store.png")
